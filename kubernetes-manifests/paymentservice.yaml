@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: paymentservice
+        image: amiokuefedocker/paymentservice:v1.0
         ports:
         - containerPort: 50051
         env:

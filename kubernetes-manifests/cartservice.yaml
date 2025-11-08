@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: cartservice
+        image: amiokuefedocker/cartservice:v1.0
         ports:
         - containerPort: 7070
         env:

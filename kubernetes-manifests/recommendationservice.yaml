@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: recommendationservice
+        image: amiokuefedocker/recommendationservice:v1.0
         ports:
         - containerPort: 8080
         readinessProbe:
